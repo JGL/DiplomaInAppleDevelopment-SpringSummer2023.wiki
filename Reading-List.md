@@ -1,11 +1,7 @@
 ## Coding Two: Further Apple Frameworks
 
-In Coding Two, we'll start by working through the following SwiftUI tutorials from Apple:
-
-1. The [SwiftUI Concepts tutorial](https://developer.apple.com/tutorials/swiftui-concepts) from Apple. "Discover tips and techniques for building multiplatform apps with this set of conceptual articles and sample code".
-2. The [Introducing SwiftUI tutorial](https://developer.apple.com/tutorials/swiftui) from Apple. "SwiftUI is a modern way to declare user interfaces for any Apple platform. Create beautiful, dynamic apps faster than ever before".
-3. The [SwiftUI part of the Develop apps for iOS tutorial](https://developer.apple.com/tutorials/app-dev-training) from Apple. "Learn the basics of Xcode, SwiftUI, and UIKit to create compelling iOS apps."
-3. The [Exploring SwiftUI Sample Apps tutorial](https://developer.apple.com/tutorials/sample-apps) from Apple. "Explore these SwiftUI samples using Swift Playgrounds on iPad or in Xcode to learn about defining user interfaces, responding to user interactions, and managing data flow".
+In this unit, we'll work through the book, [Apple Game Frameworks and Technologies - "Build 2D Games with SpriteKit & Swift"](https://pragprog.com/titles/tcswift/apple-game-frameworks-and-technologies/)
+by [Tammy Coron](https://tammycoron.com).
 
 As always, [The Official Swift Book from Apple](https://docs.swift.org/swift-book/) is a great resource, [downloadable here](https://books.apple.com/us/book/the-swift-programming-language-swift-5-7/id881256329).
 
@@ -17,6 +13,13 @@ In Product Two, we'll be building and launching individual **playful** apps for 
 <https://www.instagram.com/toadbakery/>
 
 **Playful** as in the Play and Care axis from [David Graeber's talk](https://www.youtube.com/watch?v=MN9S0HD8VH8).
+
+We'll start by working through the following SwiftUI tutorials from Apple:
+
+1. The [SwiftUI Concepts tutorial](https://developer.apple.com/tutorials/swiftui-concepts) from Apple. "Discover tips and techniques for building multiplatform apps with this set of conceptual articles and sample code".
+2. The [Introducing SwiftUI tutorial](https://developer.apple.com/tutorials/swiftui) from Apple. "SwiftUI is a modern way to declare user interfaces for any Apple platform. Create beautiful, dynamic apps faster than ever before".
+3. The [SwiftUI part of the Develop apps for iOS tutorial](https://developer.apple.com/tutorials/app-dev-training) from Apple. "Learn the basics of Xcode, SwiftUI, and UIKit to create compelling iOS apps."
+3. The [Exploring SwiftUI Sample Apps tutorial](https://developer.apple.com/tutorials/sample-apps) from Apple. "Explore these SwiftUI samples using Swift Playgrounds on iPad or in Xcode to learn about defining user interfaces, responding to user interactions, and managing data flow".
 
 All of the resources from Product One will be useful:
 
