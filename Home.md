@@ -1,4 +1,4 @@
-# Welcome to the Creative Coding Institute's 2022 Diploma in Apple Development Block 1 wiki
+# Welcome to the Creative Coding Institute's 2022 Diploma in Apple Development Block 2 wiki
 
 ## Internal Resources
 
