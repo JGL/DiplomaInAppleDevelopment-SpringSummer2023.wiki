@@ -21,6 +21,10 @@ We'll start by working through the following SwiftUI tutorials from Apple:
 3. The [SwiftUI part of the Develop apps for iOS tutorial](https://developer.apple.com/tutorials/app-dev-training) from Apple. "Learn the basics of Xcode, SwiftUI, and UIKit to create compelling iOS apps."
 3. The [Exploring SwiftUI Sample Apps tutorial](https://developer.apple.com/tutorials/sample-apps) from Apple. "Explore these SwiftUI samples using Swift Playgrounds on iPad or in Xcode to learn about defining user interfaces, responding to user interactions, and managing data flow".
 
+We'll then move onto specific technologies that you might want to use in your apps, likely starting with Augmented Reality.
+
+You should aim to have an app ready for launch at the end of this unit. Apple has provided [a large amount of content on how to make the best use of the App Store](https://developer.apple.com/app-store/articles/) - this would be a useful next steps section in your final presentation. In order to prove that your app is ready for final launch, subject to the approval of the Toad Bakery client, you should [distribute your app for testing using TestFlight](https://developer.apple.com/documentation/xcode/distributing-your-app-for-beta-testing-and-releases).
+
 All of the resources from Product One will be useful:
 
 1. You should again follow the [Develop in Swift App Design Workbook](https://education-static.apple.com/coding-club-kit/appworkbook.key).
