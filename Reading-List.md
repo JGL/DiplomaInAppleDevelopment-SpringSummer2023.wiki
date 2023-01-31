@@ -9,7 +9,7 @@ As always, [The Official Swift Book from Apple](https://docs.swift.org/swift-boo
 
 In Product Two, we'll be building and launching individual **playful** apps for the Toad Bakery:
 
-<https://www.toadbakery.com>
+<https://www.toadbakery.com> and 
 <https://www.instagram.com/toadbakery/>
 
 **Playful** as in the Play and Care axis from [David Graeber's talk](https://www.youtube.com/watch?v=MN9S0HD8VH8).
