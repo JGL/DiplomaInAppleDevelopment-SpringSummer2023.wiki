@@ -16,10 +16,12 @@ In Product Two, we'll be building and launching individual **playful** apps for 
 
 We'll start by working through the following SwiftUI tutorials from Apple:
 
-1. The [SwiftUI Concepts tutorial](https://developer.apple.com/tutorials/swiftui-concepts) from Apple. "Discover tips and techniques for building multiplatform apps with this set of conceptual articles and sample code".
+1. The [Learning SwiftUI tutorial](https://developer.apple.com/tutorials/swiftui-concepts) from Apple. "Discover tips and techniques for building multiplatform apps with this set of conceptual articles and sample code".
 2. The [Introducing SwiftUI tutorial](https://developer.apple.com/tutorials/swiftui) from Apple. "SwiftUI is a modern way to declare user interfaces for any Apple platform. Create beautiful, dynamic apps faster than ever before".
 3. The [SwiftUI part of the Develop apps for iOS tutorial](https://developer.apple.com/tutorials/app-dev-training) from Apple. "Learn the basics of Xcode, SwiftUI, and UIKit to create compelling iOS apps."
-3. The [Exploring SwiftUI Sample Apps tutorial](https://developer.apple.com/tutorials/sample-apps) from Apple. "Explore these SwiftUI samples using Swift Playgrounds on iPad or in Xcode to learn about defining user interfaces, responding to user interactions, and managing data flow".
+4. The [Exploring SwiftUI Sample Apps tutorial](https://developer.apple.com/tutorials/sample-apps) from Apple. "Explore these SwiftUI samples using Swift Playgrounds on iPad or in Xcode to learn about defining user interfaces, responding to user interactions, and managing data flow".
+5. (Optional) The [Food Truck: Building a SwiftUI multi-platform app](https://developer.apple.com/documentation/swiftui/food_truck_building_a_swiftui_multiplatform_app) tutorial from Apple. "Create a single codebase and app target for Mac, iPad, and iPhone".
+6. (Optional) The [Fruta: Building a Feature-Rich App with SwiftUI](https://developer.apple.com/documentation/swiftui/fruta_building_a_feature-rich_app_with_swiftui) tutorial from Apple. "Create a shared codebase to build a multiplatform app that offers widgets and an App Clip".
 
 We'll then move onto specific technologies that you might want to use in your apps, likely starting with Augmented Reality.
 
