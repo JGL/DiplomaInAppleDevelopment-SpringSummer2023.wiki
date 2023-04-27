@@ -6,7 +6,7 @@ by [Tammy Coron](https://tammycoron.com).
 We'll also be continuing our work through the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/), by working on the final book in the series of three, "Develop in Swift Data Collections"
 
 * [Download the Develop in Swift Data Collections for Xcode 13 Student Guide](https://apple.co/developinswiftdatacollections)
-* [Download the Develop in Swift Data Collections for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftdatacollections tg)
+* [Download the Develop in Swift Data Collections for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftdatacollectionstg)
 
 In addition, you should download the projects files for both the Student and Teacher Guides - the example files for the Student Guide are good starting points, with the example files for the Teacher Guide containing completed apps:
 
