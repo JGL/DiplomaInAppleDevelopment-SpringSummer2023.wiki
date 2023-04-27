@@ -3,6 +3,16 @@
 In this unit, we'll work through the book, [Apple Game Frameworks and Technologies - "Build 2D Games with SpriteKit & Swift"](https://pragprog.com/titles/tcswift/apple-game-frameworks-and-technologies/)
 by [Tammy Coron](https://tammycoron.com).
 
+We'll also be continuing our work through the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/), by working on the final book in the series of three, "Develop in Swift Data Collections"
+
+* [Download the Develop in Swift Data Collections for Xcode 13 Student Guide](https://apple.co/developinswiftdatacollections)
+* [Download the Develop in Swift Data Collections for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftdatacollections tg)
+
+In addition, you should download the projects files for both the Student and Teacher Guides - the example files for the Student Guide are good starting points, with the example files for the Teacher Guide containing completed apps:
+
+* [Download the Develop in Swift Data Collections Student Guide project files](https://education-static.apple.com/data-collections/xcode13/student.zip)
+* [Download the Develop in Swift Data Collections Teacher Guide project files](https://education-static.apple.com/data-collections/xcode13/teacher.zip)
+
 As always, [The Official Swift Book from Apple](https://docs.swift.org/swift-book/) is a great resource, [downloadable here](https://books.apple.com/us/book/the-swift-programming-language-swift-5-7/id881256329).
 
 ## Product Two: Individual App Design and Launch
